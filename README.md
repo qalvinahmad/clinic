@@ -4,6 +4,8 @@
 
 <p align="center"><img src="promo.gif" width="480" alt="SantriSehat demo"></p>
 
+**[Live demo](https://klinik-ashen.vercel.app)**
+
 ## Features
 
 - Examinations with prescriptions that reduce medicine stock
